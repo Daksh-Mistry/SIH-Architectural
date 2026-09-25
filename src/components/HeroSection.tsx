@@ -6,6 +6,7 @@
 import React, { useState } from 'react';
 import { ArrowDown, ShieldCheck, Database, Layers, Sparkles, Activity, Cpu } from 'lucide-react';
 import { motion } from 'motion/react';
+import heroRefineryImg from '../assets/images/hero_industrial_refinery_1790329418593.jpg';
 
 interface HeroSectionProps {
   onExploreClick: () => void;
@@ -125,7 +126,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onExploreClick, onSimu
             </div>
 
             <img
-              src="/src/assets/images/hero_industrial_refinery_1790329418593.jpg"
+              src={heroRefineryImg}
               alt="Industrial refinery and energy infrastructure requiring standardized material codification across Indian CPSEs"
               className={`w-full h-full object-cover transition-opacity duration-700 ${imgLoaded ? 'opacity-85' : 'opacity-0'}`}
               onLoad={() => setImgLoaded(true)}

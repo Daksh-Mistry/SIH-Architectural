@@ -7,6 +7,7 @@ import React, { useState } from 'react';
 import { NID_SEGMENTS } from '../data/mockCpseData.ts';
 import { Info, Check, HelpCircle, Layers, FileCode2, Scan, ChevronRight } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
+import valveSpecImg from '../assets/images/industrial_valve_spec_1790329435145.jpg';
 
 export const NidStructureSection: React.FC = () => {
   const [activeSegmentIndex, setActiveSegmentIndex] = useState<number>(0);
@@ -201,7 +202,7 @@ export const NidStructureSection: React.FC = () => {
               </div>
 
               <img
-                src="/src/assets/images/industrial_valve_spec_1790329435145.jpg"
+                src={valveSpecImg}
                 alt="Technical CAD rendering of industrial stainless steel ball valve with engineering dimension specifications"
                 className={`w-full h-full object-cover transition-opacity duration-700 ${cadImgLoaded ? 'opacity-90' : 'opacity-0'}`}
                 onLoad={() => setCadImgLoaded(true)}
