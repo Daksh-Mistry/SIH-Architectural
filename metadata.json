@@ -1,0 +1,6 @@
+{
+  "name": "NID Bridge - CPSE Material Code Harmonization",
+  "description": "AI-Driven Standardization and Harmonization of Material Codes Across CPSEs for SIH 2026 by Team Antimatter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
